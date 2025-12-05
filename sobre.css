@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Lora", serif;
+}
+
+/* Corpo da página */
+body {
+    font-family: "Lora", serif;
+    background: #ffeaf1;  /* rosa clarinho */
+    color: #444;
+    line-height: 1.7;
+}
+
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #FEF0F0;
+    color: rgb(245, 125, 149);
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 3rem;
+    color: #e65a8d; /* rosa forte */
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 1.3rem;
+    font-style: italic;
+    color: #e65a8d; /* rosa forte */
+}
+
+/* Menu de navegação */
+nav {
+    margin-top: 15px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #f7a8c9; /* rosa mais clarinho para links */
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #e65a8d; /* rosa forte no hover */
+    font-weight: bold;
+    transform: scale(1.05);
+}
+
+/* Conteúdo principal */
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Seções (cartão branco) */
+section {
+    background: #fff; /* branco limpo */
+    padding: 40px 40px 50px 40px;
+    margin-bottom: 40px;
+    border-radius: 20px;
+    box-shadow: 0 6px 25px rgba(255, 77, 148, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 40px rgba(255, 77, 148, 0.25);
+}
+
+/* Títulos das seções */
+section h2 {
+    color: #ff3385; /* rosa vibrante */
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    border-bottom: 3px solid #ff3385;
+    padding-bottom: 8px;
+    font-weight: 700;
+}
+
+/* Parágrafos */
+section p {
+    font-size: 1.15rem;
+    color: #555;
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+/* Listas */
+ul {
+    list-style-type: disc;
+    padding-left: 30px;
+    color: #666;
+    font-size: 1.1rem;
+}
+
+ul li {
+    margin-bottom: 12px;
+}
+
+/* Mensagem final */
+.mensagem-final {
+    text-align: center;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #ff1a75;
+    margin-top: 30px;
+}
+
+/* Rodapé */
+footer {
+    max-width: 900px;
+    margin: 50px auto 20px auto;
+    text-align: center;
+    font-size: 1rem;
+    color: white;
+    background-color: #ff66a3;
+    padding: 20px;
+    border-radius: 12px;
+}

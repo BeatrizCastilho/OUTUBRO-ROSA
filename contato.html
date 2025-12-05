@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contato - Campanha Outubro Rosa</title>
+    <link rel="stylesheet" href="constato.css">
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Roboto:wght@100;900&family=Lora:wght@400;700&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+      
+
+<header>
+    <h1>Contato</h1>
+    <p>Estamos aqui para ouvir você. Entre em contato conosco!</p>
+    
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="prevsaude.html">Prevenção e Saúde</a></li>
+                <li><a href="sobre.html">Sobre a campanha</a></li>
+                <li><a href="pages/contato.html">Contato</a></li>
+            </ul>
+        </nav>
+</header>
+
+<main>
+    <section>
+        <h2>Fale Conosco</h2>
+        <p>Tem dúvidas, sugestões ou deseja participar da campanha? Use o formulário abaixo para nos enviar uma mensagem.</p>
+
+        <form id="whatsappForm">
+    <label for="nome">Nome completo:</label>
+    <input type="text" id="nome" name="nome" required />
+
+    <label for="email">E-mail:</label>
+    <input type="email" id="email" name="email" required />
+
+    <label for="mensagem">Mensagem:</label>
+    <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+    <button type="submit">Enviar via WhatsApp</button>
+</form>
+
+<script>
+const form = document.getElementById('whatsappForm');
+
+form.addEventListener('submit', function(e) {
+    e.preventDefault(); 
+
+    const nome = form.nome.value;
+    const email = form.email.value;
+    const mensagem = form.mensagem.value;
+
+    const numeroWhatsApp = "5519986006363";
+    const texto = `Olá! Meu nome é ${nome}, meu email é ${email}. Mensagem: ${mensagem}`;
+
+    const url = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(texto)}`;
+    window.open(url, "_blank");
+});
+</script>
+
+    </section>
+
+    <section>
+        <h2>Outros canais</h2>
+        <p><strong>E-mail:</strong> contato@outubrorosa.com.br</p>
+        <p><strong>Telefone:</strong> (11) 99999-9999</p>
+        <p><strong>Redes Sociais:</strong> @OutubroRosa</p>
+    </section>
+</main>
+
+<footer>
+    <p>© 2025 Campanha Outubro Rosa - Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
